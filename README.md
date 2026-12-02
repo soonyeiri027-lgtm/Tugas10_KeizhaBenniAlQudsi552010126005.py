@@ -1,1 +1,0 @@
-# Tugas10_KeizhaBenniAlQudsi552010126005.py
